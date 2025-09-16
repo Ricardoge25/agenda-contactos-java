@@ -47,9 +47,9 @@ public class Contacto {
     @Override
     public String toString() {
         return "--------- CONTACTO ---------\n" +
-                "Nombre\t: " + nombre + "\n" +
-                "Teléfono\t: " + numTelefono + "\n" +
-                "Email\t: " + email + "\n";
+                "Nombre:\t " + nombre + "\n" +
+                "Teléfono:\t " + numTelefono + "\n" +
+                "Email:\t " + email + "\n";
     }
 
     @Override
